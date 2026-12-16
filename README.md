@@ -22,14 +22,15 @@ The code behind these projects is private: the first four belong to my employer,
 ## IoT terminal at a glance
 
 ```mermaid
-flowchart LR
-    M[Bag-sealing machine] --> T[ESP32 terminal<br/>C++ and FreeRTOS]
-    H[Delta HMI] <-->|Modbus RTU / RS-485| T
-    T -->|HTTP, kept on device<br/>until confirmed| S[Server]
+flowchart TD
+    M[Bag-sealing machine] --> T[ESP32 terminal: C++ and FreeRTOS]
+    H[Delta HMI] <-->|Modbus RTU| T
+    T -->|HTTP| S[Server]
     S --> K[TEEP per machine]
-    K --> A[WhatsApp alerts and<br/>end-of-shift summary]
-    S -.->|OTA firmware| T
+    K --> A[Alerts and shift summary]
 ```
+
+Records stay on the terminal until the server confirms receipt, and firmware is updated remotely (OTA).
 
 ## Tools
 
