@@ -1,38 +1,49 @@
-# ¡Hola! 👋
+# Adrián Estrada Ríos
 
-## 🛠 Sobre mí
+**Mechatronics & Software Engineer** | Industrial Automation & Control | IoT & Embedded Systems | Industry 4.0 | AI-Driven Solutions
 
-- 🤖 **Ingeniero Mecatrónico** egresado del **ITM**  
-- 🏭 Trabajo en **Impresos Flexográficos** como **Desarrollador I+D**  
-- 🌍 Apasionado por el **IoT**, la **automatización** y el **desarrollo de hardware**  
-- 🕹️ Amante de los **videojuegos**  
+I connect machinery, electronics, data, and enterprise systems. My work goes from the plant floor (PLCs, drives, ESP32 terminals) to the software that runs on top of it (APIs, databases, web platforms).
 
-### 💻 Tecnologías que uso
+Medellín, Colombia · [LinkedIn](https://www.linkedin.com/in/adrianestradarios)
 
-- 🔹 **C++** (especialmente para **Arduino**)  
-- 🐍 **Python**  
-- 🔗 **Protocolos de comunicación** (RS-485, Modbus, MQTT)  
+## Selected work
 
-### 🚀 Actualmente
+| Project | Problem | Solution | Result |
+|---|---|---|---|
+| **Enterprise ERP Platform** | Seven business areas worked on fragmented legacy systems | Centralized, modular web platform, built as sole developer | In production, used by about 20 employees (30% of the company) |
+| **Industrial IoT Terminal** | No real-time data on machine production or downtime | ESP32 terminal connected to a Delta HMI over Modbus RTU/RS-485, with OTA updates | Production, downtime, and causes recorded in real time, with automatic TEEP and alerts |
+| **Database Modernization** | Data spread across Microsoft Access and MySQL | 125+ migration scripts to SQL Server, each with its own rollback | Migrated without stopping operations |
+| **Industrial Automation & Control** | Presses with disabled electronic functions and obsolete parts | Electronics recovery, PLC and drive diagnostics, 3D-printed spare parts | Machine functions restored and print quality controlled at high speed |
+| **Kolcha** (personal) | Personal transactions scattered across bank SMS and email | Android app that uses AI to interpret and categorize them into a COP and USD budget | Working product with its own admin panel |
+| **claude-setup** (personal) | AI development environments are hard to reproduce safely | Installer for agents, rules, and MCP servers, with secret protection and security scanning | Same environment, rebuilt on another machine |
 
-- 🌱 Aprendiendo **Git y GitHub**  
-- ⚡ Optimizando proyectos en **ESP32**  
----
+The code behind these projects is private: the first four belong to my employer, and the personal ones are not public yet.
 
-### :zap: Actividad reciente
-<!--RECENT_ACTIVITY:start-->
-<!--RECENT_ACTIVITY:end-->
+## IoT terminal at a glance
 
-<!--RECENT_ACTIVITY:last_update-->
-Last Updated: Tuesday, December 15th, 2026, 9:43:36 AM
-<!--RECENT_ACTIVITY:last_update_end-->
+```mermaid
+flowchart LR
+    M[Bag-sealing machine] --> T[ESP32 terminal<br/>C++ and FreeRTOS]
+    H[Delta HMI] <-->|Modbus RTU / RS-485| T
+    T -->|HTTP, kept on device<br/>until confirmed| S[Server]
+    S --> K[TEEP per machine]
+    K --> A[WhatsApp alerts and<br/>end-of-shift summary]
+    S -.->|OTA firmware| T
+```
 
----
+## Tools
 
-### 📫 **¡Conéctemos!**  
+- **Embedded and IoT:** C++, ESP32, FreeRTOS, PlatformIO, Arduino, Modbus RTU, RS-485, OTA
+- **Automation and control:** Siemens S7-200 and TIA Portal, Delta HMI (DOPSoft), ARADEX drives
+- **Software:** Python, FastAPI, React, TypeScript, Electron, React Native, REST APIs
+- **Data:** SQL Server, MySQL, PostgreSQL/Supabase, Microsoft Access
+- **Quality:** pytest, Playwright, Git
+- **Applied AI:** Claude Code, Model Context Protocol (MCP), AI agents, Claude and Gemini APIs
 
-🔗 [LinkedIn](https://www.linkedin.com/in/adrian-estrada-1b8a74245/)
+## How I build
 
-![GitHub commit activity](https://img.shields.io/github/commit-activity/m/Glowbig/Glowbig)
+I develop software with AI assistance and own the parts that decide whether it works: requirements, architecture, business rules, validation, testing, and deployment. The ERP platform has more than 300 automated test files.
 
-Si te interesa el **IoT**, la **programación embebida** o simplemente quieres charlar, ¡contáctame!  
+## Get in touch
+
+I am looking for roles where industrial automation, software, and applied AI solve operational problems. The best way to reach me is a message on [LinkedIn](https://www.linkedin.com/in/adrianestradarios).
